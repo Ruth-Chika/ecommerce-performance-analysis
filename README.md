@@ -6,7 +6,7 @@ An end-to-end data analytics project involving data cleaning, transformation, an
 
 ## Project Overview
 
-This project analyses 7,000 rows of e-commerce transactions data from a retail company operating across three markets — GB, NG, and US. The raw dataset contained significant quality issues that required extensive cleaning before analysis could begin.
+This project analyses 7,000 rows of e-commerce transactions data from a retail company operating across three markets  GB, NG, and US. The raw dataset contained significant quality issues that required extensive cleaning before analysis could begin.
 
 The goal was to clean and preprocess the data, combine two separate datasets into one unified table, and build an interactive two-page dashboard that tells a clear story about sales performance and operational efficiency.
 
